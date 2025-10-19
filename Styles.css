@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, serif, sans-serif;
+    line-height: 1.6;
+    color: black;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+
+/* ########## Nav Bar ######### */
+
+.navbar ul{
+    display: block;
+    flex-direction: row;
+    margin:0;
+    background-color: #000000;
+    padding: 20px;
+    justify-content: space-between;
+    font-size: 150%;
+}
+
+nav ul .logo img{
+    float: left;
+    max-width: 300px;
+}
+
+nav ul .hide{
+    float:right;
+}
+
+nav ul li{
+    text-transform: uppercase;
+    list-style-type: none;
+}
+
+
+nav ul .hamburg{
+    display: none;
+    font-size:200%;
+}
+
+nav a{
+    text-decoration: none;
+    padding: 10px;
+    color: #D8D8D8;
+    font-size: 90%;
+}
+
+@media(max-width:576px){
+    nav ul{
+        flex-direction: column;
+    }
+    nav ul .hamburg{
+        display: block;
+        float: right;
+    }
+    nav ul .hide{
+        display: none;
+    }
+    .navbar ul{
+        display: flex;
+    }
+}
+
+@media(max-width:810px){
+    nav ul .hamburg{
+        display: block;
+        float: right;
+    }
+    nav ul .hide{
+        display: none;
+    }
+    .navbar ul{
+        display: flex;
+        
+    }
+}
+
+/* ####### About Us Section ######## */
+
+section h2{
+    padding: 30px;
+}
+
+.about{
+    display:flex;
+}
+
+.about-flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #B4B8BD;
+    padding: 15px;
+}
+
+.about-flex img{
+    border-radius: 20%;
+    padding: 10px;
+    max-width: 70%;
+    margin: 20px;
+}
+
+.testimonial-1, .testimonial-2, .testimonial-3{
+    background-color: #D4D4D4;
+    border-color: #000;
+    font-size: 60%;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+@media(max-width:567px){
+    .about-flex{
+        flex-wrap: wrap;
+    }
+
+@media(max-width:810px){
+    .fixed-box{
+        max-width: 100px;
+    }
+}
+
+
+
+/* ######### Project Section ######### */
+
+
+
+
+
+
+/*####### Contact Section ######*/
+
+.Contact-heading{
+    padding: 30px;
+}
+
+.form{
+    padding:20px;
+    background-color: #B4B8BD;
+    margin: auto;
+    
+}
+
+button, input, textarea{
+    padding: 30px;
+    background-color:#979797;
+    border:0px;
+    border-radius: 5px;
+}
+
+footer{
+    background-color: rgb(23, 15, 25);
+    padding: 10px;
+    color: #ffffff;
+}
+
+.footer-flex {
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+.footer-flex a{
+    text-decoration: none;
+    color:#DAF5DA;
+}
+
+.footer-flex a:hover{
+    color: #156E84;
+    animation: ease-in;
+    animation-duration: 0.5s;
+}
+}
